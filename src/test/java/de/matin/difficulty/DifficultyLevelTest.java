@@ -32,9 +32,9 @@ class DifficultyLevelTest {
     void name() {
         //ARRANGE
         Game game = new Game(DifficultyLevel.EASY,45);
-        //ASSERT
-        game.checkGuess(45);
         //ACT
+        game.checkGuess(45);
+        //ASSERT
         Assertions.assertTrue(game.hasWon());
 
     }
